@@ -1,0 +1,74 @@
+{
+  "actions": [
+    "spec_created",
+    "source_added:dive-0.12.0.tar.gz",
+    "source_added:dive-0.12.0-vendor.tar.xz",
+    "sources_sha256_written",
+    "sources_extra_sha256_written",
+    "sources_gost_written",
+    "sources_extra_gost_written",
+    "lock_written",
+    "metadata_written"
+  ],
+  "diff": {
+    "package": "dive",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": true,
+        "new": "0.12.0-1",
+        "old": null
+      },
+      "name": {
+        "changed": false,
+        "new": "dive",
+        "old": null
+      },
+      "release": {
+        "changed": true,
+        "new": "1",
+        "old": null
+      },
+      "version": {
+        "changed": true,
+        "new": "0.12.0",
+        "old": null
+      }
+    },
+    "sources": {
+      "added": [
+        "dive-0.12.0-vendor.tar.xz",
+        "dive-0.12.0.tar.gz"
+      ],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 2,
+      "old_total": 0,
+      "removed": [],
+      "unchanged": []
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": null,
+      "exists_in_core": false,
+      "new_sha256": "35a2e67acc70ab49fac087549002c09eb84fecb6c9f9c18f994598febfacc04f",
+      "old_lock_sha256": null
+    },
+    "spec_file": "dive.spec",
+    "status": "new"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "5.0"
+  },
+  "mode": "update",
+  "package": "dive",
+  "run_id": "20260430T133634Z"
+}

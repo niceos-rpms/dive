@@ -1,0 +1,26 @@
+{
+  "branch": "niceos-5.2",
+  "excluded_examples": [
+    {
+      "path": "SOURCES/dive-0.12.0-vendor.tar.xz",
+      "reason": "heavy:SOURCES/*.tar.*"
+    },
+    {
+      "path": "SOURCES/dive-0.12.0.tar.gz",
+      "reason": "heavy:SOURCES/*.tar.*"
+    }
+  ],
+  "files_copied": 10,
+  "files_excluded": 2,
+  "generated_at_utc": "2026-04-30T13:37:55Z",
+  "generator": {
+    "name": "niceos_distgit_import_https_v12.py",
+    "version": "12.0"
+  },
+  "include_heavy": false,
+  "include_scanner_raw": false,
+  "package": "dive",
+  "repo": "rpms/dive",
+  "schema": "niceos.distgit-import-manifest.v1",
+  "sync_mode": "mirror"
+}

@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 2,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "dive-0.12.0.tar.gz",
+      "gost12": "3306f5e844328c59262c84baa577e9d9dd06b1a33d5bd52021ecb281aa02f2f3",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "dive-0.12.0.tar.gz",
+      "remote_url": "https://github.com/wagoodman/dive/archive/refs/tags/v0.12.0.tar.gz#/dive-0.12.0.tar.gz",
+      "sha256": "2b69b8d28220c66e2575a782a370a0c05077936ae3ce69180525412fcca09230",
+      "size": 5844820,
+      "token": "https://github.com/wagoodman/dive/archive/refs/tags/v0.12.0.tar.gz#/dive-0.12.0.tar.gz",
+      "wanted": "dive-0.12.0.tar.gz"
+    },
+    {
+      "dst_name": "dive-0.12.0-vendor.tar.xz",
+      "gost12": "b17f871175975f5c7a503a0c235913f9939431693132160d96e14f119ebc8fcb",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "dive-0.12.0-vendor.tar.xz",
+      "remote_url": null,
+      "sha256": "d46e0728e3b4e9962fd237370706257557557dcfda3854cdfb162a40729a0705",
+      "size": 1438672,
+      "token": "dive-0.12.0-vendor.tar.xz",
+      "wanted": "dive-0.12.0-vendor.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "dive",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.12.0-1",
+    "name": "dive",
+    "release": "1",
+    "version": "0.12.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "dive.spec",
+    "gost12": "34c15a556b7260b43107b2054c0555bc2b7675a749351d1165afd2d900dcda05",
+    "preprocessed_sha256": "cae10faf4f0c0554fe163a89bf5bd438f5c5f3273e29e4509d2f4370a8707f16",
+    "sha256": "35a2e67acc70ab49fac087549002c09eb84fecb6c9f9c18f994598febfacc04f"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/wagoodman/dive"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "dive",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "dive"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.12.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "35a2e67acc70ab49fac087549002c09eb84fecb6c9f9c18f994598febfacc04f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "dc1f4bdd07a4c2b0305d6cbb7fd7e04a66c466958d50c001d07ae3bdba37b2e3"
+        }
+      ],
+      "purl": "pkg:rpm/dive@0.12.0-1",
+      "type": "library",
+      "version": "0.12.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2b69b8d28220c66e2575a782a370a0c05077936ae3ce69180525412fcca09230"
+        }
+      ],
+      "name": "dive-0.12.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/wagoodman/dive/archive/refs/tags/v0.12.0.tar.gz#/dive-0.12.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "dive-0.12.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d46e0728e3b4e9962fd237370706257557557dcfda3854cdfb162a40729a0705"
+        }
+      ],
+      "name": "dive-0.12.0-vendor.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "dive-0.12.0-vendor.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "dive-0.12.0-vendor.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/wagoodman/dive"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "dive",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "dive"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.12.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "35a2e67acc70ab49fac087549002c09eb84fecb6c9f9c18f994598febfacc04f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "dc1f4bdd07a4c2b0305d6cbb7fd7e04a66c466958d50c001d07ae3bdba37b2e3"
+        }
+      ],
+      "purl": "pkg:rpm/dive@0.12.0-1",
+      "type": "library",
+      "version": "0.12.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "5.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
