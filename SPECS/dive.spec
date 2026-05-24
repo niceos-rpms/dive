@@ -12,7 +12,7 @@
 %bcond_without  tests
 
 Name:           %{_repo}
-Version:        0.12.0
+Version:        0.13.1
 Release:        1%{?dist}
 Summary:        Docker/OCI image analyzer for layer efficiency and wasted space
 Summary(ru):    Анализатор образов Docker/OCI: слои, эффективность, потери места
@@ -114,5 +114,10 @@ install -Dpm 0644 README.md     %{buildroot}%{_datadir}/doc/%{name}/README.md
 # EN: no-op
 
 %changelog
+* Sun May 24 2026 NiceOS Team <support@niceos.ru> - 0.13.1-1
+- Upstream bugfix release: fix layer selection to select only one layer, GitLab CI integration, container creation after 0.13.0, and `getent` lookup; add x-cmd install support.
+- Релиз upstream с исправлениями: выбор слоя теперь ограничен одним слоем, исправлены GitLab CI integration, создание контейнера после 0.13.0 и поиск `getent`; добавлен способ установки через x-cmd.
+
+
 * Thu Apr 30 2026 NiceOS Team <niceos@ncsgp.ru> - 0.12.0-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
