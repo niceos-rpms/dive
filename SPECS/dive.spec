@@ -115,9 +115,7 @@ install -Dpm 0644 README.md     %{buildroot}%{_datadir}/doc/%{name}/README.md
 
 %changelog
 * Sun May 24 2026 NiceOS Team <support@niceos.ru> - 0.13.1-1
-- EN: * Update dive to 0.13.1.
 - Upstream bugfix release: fix layer selection to select only one layer, GitLab CI integration, container creation after 0.13.0, and `getent` lookup; add x-cmd install support.
-- RU: * Обновление dive до 0.13.1.
 - Релиз upstream с исправлениями: выбор слоя теперь ограничен одним слоем, исправлены GitLab CI integration, создание контейнера после 0.13.0 и поиск `getent`; добавлен способ установки через x-cmd.
 
 
