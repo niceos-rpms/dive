@@ -19,10 +19,10 @@
   "generator": {
     "name": "mkcore.py",
     "vendor": "NiceSOFT",
-    "version": "5.0"
+    "version": "4.0"
   },
   "identifiers": {
-    "purl_rpm": "pkg:rpm/dive@0.12.0-1"
+    "purl_rpm": "pkg:rpm/dive@0.13.1-1"
   },
   "language_ecosystems": {
     "pypi": {
@@ -35,35 +35,10 @@
     "has_changes": true,
     "sources_added": 2,
     "sources_changed_same_name": 0,
-    "sources_removed": 0,
-    "spec_changed": false
+    "sources_removed": 2,
+    "spec_changed": true
   },
-  "llm": {
-    "analysis": {
-      "category": "tool",
-      "confidence": 0.9,
-      "maintenance_class": "leaf",
-      "packaging_notes_ru": "Пакет собирается с BuildRequires golang >= 1.21 и использует vendored source tarball; при обновлении важно синхронизировать основной tarball и vendor-архив, а также проверять, что имя проекта и путь к upstream остаются неизменными.",
-      "risk_tags": [
-        "cli-tool",
-        "docker",
-        "oci",
-        "golang",
-        "vendor-bundled"
-      ],
-      "role_en": "CLI tool for analyzing Docker/OCI image layers, efficiency, and wasted space.",
-      "role_ru": "Утилита для анализа Docker/OCI-образов: показывает эффективность слоёв и выявляет лишнее место в образе.",
-      "security_relevance": "low",
-      "upstream_notes_ru": "Источник и идентификаторы указывают на upstream wagoodman/dive в GitHub; имеет смысл отслеживать релизы и изменения в работе с Docker/OCI-форматами, а также совместимость с актуальной версией Go.",
-      "warnings": [
-        "CPE-кандидат по фактам не подтверждён на 100%, есть лишь вероятное соответствие по upstream wagoodman/dive.",
-        "Факты указывают на сборку из vendor-архива; при пересборке возможны расхождения зависимостей при обновлении upstream."
-      ]
-    },
-    "enabled": true,
-    "status": "ok"
-  },
-  "lock_sha256": "dc1f4bdd07a4c2b0305d6cbb7fd7e04a66c466958d50c001d07ae3bdba37b2e3",
+  "lock_sha256": "88d38c74d8f37b0ce58ba479c48054bbf806de01a7885fd54ce403daddaf5818",
   "metadata_format": 2,
   "package_dir": "dive",
   "package_dir_policy": "spec-basename",
@@ -85,28 +60,28 @@
   "sources": {
     "items": [
       {
-        "dst_name": "dive-0.12.0.tar.gz",
-        "gost12": "3306f5e844328c59262c84baa577e9d9dd06b1a33d5bd52021ecb281aa02f2f3",
+        "dst_name": "dive-0.13.1.tar.gz",
+        "gost12": "e495e6b7715c432c34553ec512257fc13c29146112e2c62c2d3743354270c595",
         "index": 0,
         "kind": "Source",
-        "pool_path": "dive-0.12.0.tar.gz",
-        "remote_url": "https://github.com/wagoodman/dive/archive/refs/tags/v0.12.0.tar.gz#/dive-0.12.0.tar.gz",
-        "sha256": "2b69b8d28220c66e2575a782a370a0c05077936ae3ce69180525412fcca09230",
-        "size": 5844820,
-        "token": "https://github.com/wagoodman/dive/archive/refs/tags/v0.12.0.tar.gz#/dive-0.12.0.tar.gz",
-        "wanted": "dive-0.12.0.tar.gz"
+        "pool_path": "dive-0.13.1.tar.gz",
+        "remote_url": "https://github.com/wagoodman/dive/archive/refs/tags/v0.13.1.tar.gz#/dive-0.13.1.tar.gz",
+        "sha256": "2a9666e9c3fddd5e2e5bad81dccda520b8102e7cea34e2888f264b4eb0506852",
+        "size": 5873218,
+        "token": "https://github.com/wagoodman/dive/archive/refs/tags/v0.13.1.tar.gz#/dive-0.13.1.tar.gz",
+        "wanted": "dive-0.13.1.tar.gz"
       },
       {
-        "dst_name": "dive-0.12.0-vendor.tar.xz",
-        "gost12": "b17f871175975f5c7a503a0c235913f9939431693132160d96e14f119ebc8fcb",
+        "dst_name": "dive-0.13.1-vendor.tar.xz",
+        "gost12": "c506bb7b6a6b04664d95fc97c760d5da2d43af06ba34070a7c7d17c71c381d9c",
         "index": 1,
         "kind": "Source",
-        "pool_path": "dive-0.12.0-vendor.tar.xz",
+        "pool_path": "dive-0.13.1-vendor.tar.xz",
         "remote_url": null,
-        "sha256": "d46e0728e3b4e9962fd237370706257557557dcfda3854cdfb162a40729a0705",
-        "size": 1438672,
-        "token": "dive-0.12.0-vendor.tar.xz",
-        "wanted": "dive-0.12.0-vendor.tar.xz"
+        "sha256": "58440015202e4299ec453ab8cd4df575680bda7892263fc0ecab56837e46183b",
+        "size": 2072720,
+        "token": "dive-0.13.1-vendor.tar.xz",
+        "wanted": "dive-0.13.1-vendor.tar.xz"
       }
     ],
     "patches_total": 0,
@@ -115,16 +90,16 @@
   },
   "spec": {
     "epoch": null,
-    "evr": "0.12.0-1",
-    "gost12": "34c15a556b7260b43107b2054c0555bc2b7675a749351d1165afd2d900dcda05",
+    "evr": "0.13.1-1",
+    "gost12": "b8198ace1d6bd52c8ef0f18cdd9a03c4546fa1ffe9f9f40d43e7cbe3f46299c2",
     "license": "MIT",
     "name_tag": "dive",
-    "preprocessed_sha256": "cae10faf4f0c0554fe163a89bf5bd438f5c5f3273e29e4509d2f4370a8707f16",
+    "preprocessed_sha256": "c7587ad99a84c9f8e7efa204705251d56b509477b50ef2a8f12c8c14e52b8baf",
     "release": "1",
-    "sha256": "35a2e67acc70ab49fac087549002c09eb84fecb6c9f9c18f994598febfacc04f",
+    "sha256": "3e9debb5ac87ea088fdd760493e11708352d5ad9a1396a42864eded7bdf967f1",
     "summary": "Docker/OCI image analyzer for layer efficiency and wasted space",
     "url": "https://github.com/wagoodman/dive",
-    "version": "0.12.0"
+    "version": "0.13.1"
   },
   "upstream_hints": {
     "github": [

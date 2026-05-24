@@ -1,12 +1,9 @@
 {
   "actions": [
-    "spec_created",
-    "source_added:dive-0.12.0.tar.gz",
-    "source_added:dive-0.12.0-vendor.tar.xz",
+    "source_added:dive-0.13.1.tar.gz",
+    "source_added:dive-0.13.1-vendor.tar.xz",
     "sources_sha256_written",
-    "sources_extra_sha256_written",
     "sources_gost_written",
-    "sources_extra_gost_written",
     "lock_written",
     "metadata_written"
   ],
@@ -20,55 +17,58 @@
       },
       "evr": {
         "changed": true,
-        "new": "0.12.0-1",
-        "old": null
+        "new": "0.13.1-1",
+        "old": "0.12.0-1"
       },
       "name": {
         "changed": false,
         "new": "dive",
-        "old": null
+        "old": "dive"
       },
       "release": {
-        "changed": true,
+        "changed": false,
         "new": "1",
-        "old": null
+        "old": "1"
       },
       "version": {
         "changed": true,
-        "new": "0.12.0",
-        "old": null
+        "new": "0.13.1",
+        "old": "0.12.0"
       }
     },
     "sources": {
       "added": [
-        "dive-0.12.0-vendor.tar.xz",
-        "dive-0.12.0.tar.gz"
+        "dive-0.13.1-vendor.tar.xz",
+        "dive-0.13.1.tar.gz"
       ],
       "changed_same_name": [],
       "kind_or_index_changed": [],
       "new_total": 2,
-      "old_total": 0,
-      "removed": [],
+      "old_total": 2,
+      "removed": [
+        "dive-0.12.0-vendor.tar.xz",
+        "dive-0.12.0.tar.gz"
+      ],
       "unchanged": []
     },
     "spec": {
       "changed_vs_dst": false,
-      "changed_vs_lock": false,
-      "dst_sha256": null,
-      "exists_in_core": false,
-      "new_sha256": "35a2e67acc70ab49fac087549002c09eb84fecb6c9f9c18f994598febfacc04f",
-      "old_lock_sha256": null
+      "changed_vs_lock": true,
+      "dst_sha256": "3e9debb5ac87ea088fdd760493e11708352d5ad9a1396a42864eded7bdf967f1",
+      "exists_in_core": true,
+      "new_sha256": "3e9debb5ac87ea088fdd760493e11708352d5ad9a1396a42864eded7bdf967f1",
+      "old_lock_sha256": "35a2e67acc70ab49fac087549002c09eb84fecb6c9f9c18f994598febfacc04f"
     },
     "spec_file": "dive.spec",
-    "status": "new"
+    "status": "existing"
   },
   "dry_run": false,
   "generator": {
     "name": "mkcore.py",
     "vendor": "NiceSOFT",
-    "version": "5.0"
+    "version": "4.0"
   },
   "mode": "update",
   "package": "dive",
-  "run_id": "20260430T133634Z"
+  "run_id": "20260524T172822Z"
 }

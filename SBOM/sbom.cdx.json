@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "0.12.0-1"
+          "value": "0.13.1-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "35a2e67acc70ab49fac087549002c09eb84fecb6c9f9c18f994598febfacc04f"
+          "value": "3e9debb5ac87ea088fdd760493e11708352d5ad9a1396a42864eded7bdf967f1"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "dc1f4bdd07a4c2b0305d6cbb7fd7e04a66c466958d50c001d07ae3bdba37b2e3"
+          "value": "88d38c74d8f37b0ce58ba479c48054bbf806de01a7885fd54ce403daddaf5818"
         }
       ],
-      "purl": "pkg:rpm/dive@0.12.0-1",
+      "purl": "pkg:rpm/dive@0.13.1-1",
       "type": "library",
-      "version": "0.12.0-1"
+      "version": "0.13.1-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "2b69b8d28220c66e2575a782a370a0c05077936ae3ce69180525412fcca09230"
+          "content": "2a9666e9c3fddd5e2e5bad81dccda520b8102e7cea34e2888f264b4eb0506852"
         }
       ],
-      "name": "dive-0.12.0.tar.gz",
+      "name": "dive-0.13.1.tar.gz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://github.com/wagoodman/dive/archive/refs/tags/v0.12.0.tar.gz#/dive-0.12.0.tar.gz"
+          "value": "https://github.com/wagoodman/dive/archive/refs/tags/v0.13.1.tar.gz#/dive-0.13.1.tar.gz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "dive-0.12.0.tar.gz"
+          "value": "dive-0.13.1.tar.gz"
         }
       ],
       "type": "file"
@@ -70,10 +70,10 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "d46e0728e3b4e9962fd237370706257557557dcfda3854cdfb162a40729a0705"
+          "content": "58440015202e4299ec453ab8cd4df575680bda7892263fc0ecab56837e46183b"
         }
       ],
-      "name": "dive-0.12.0-vendor.tar.xz",
+      "name": "dive-0.13.1-vendor.tar.xz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -85,11 +85,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "dive-0.12.0-vendor.tar.xz"
+          "value": "dive-0.13.1-vendor.tar.xz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "dive-0.12.0-vendor.tar.xz"
+          "value": "dive-0.13.1-vendor.tar.xz"
         }
       ],
       "type": "file"
@@ -118,26 +118,26 @@
         },
         {
           "name": "niceos:evr",
-          "value": "0.12.0-1"
+          "value": "0.13.1-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "35a2e67acc70ab49fac087549002c09eb84fecb6c9f9c18f994598febfacc04f"
+          "value": "3e9debb5ac87ea088fdd760493e11708352d5ad9a1396a42864eded7bdf967f1"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "dc1f4bdd07a4c2b0305d6cbb7fd7e04a66c466958d50c001d07ae3bdba37b2e3"
+          "value": "88d38c74d8f37b0ce58ba479c48054bbf806de01a7885fd54ce403daddaf5818"
         }
       ],
-      "purl": "pkg:rpm/dive@0.12.0-1",
+      "purl": "pkg:rpm/dive@0.13.1-1",
       "type": "library",
-      "version": "0.12.0-1"
+      "version": "0.13.1-1"
     },
     "tools": [
       {
         "name": "mkcore.py",
         "vendor": "NiceSOFT",
-        "version": "5.0"
+        "version": "4.0"
       }
     ]
   },
